@@ -1,0 +1,98 @@
+{
+  "item": "INFO-1",
+  "formato": "multipla_escolha",
+  "referencia_de_formato": "https://arquivos.qconcursos.com/prova/arquivo_prova/114673/ibgp-2023-prefeitura-de-uberaba-mg-coordenador-pedagogico-ii-prova.pdf#page=9",
+  "questoes": [
+    {
+      "enunciado": "No Explorador de Arquivos, um fiscal precisa transferir um relatório da pasta Vistorias para a pasta Arquivo. Ao fim da operação, o relatório deve ficar somente na pasta Arquivo. Quais comandos ele deve usar, respectivamente, na origem e no destino?",
+      "alternativas": {
+        "A": "Copiar e Colar.",
+        "B": "Recortar e Colar.",
+        "C": "Copiar e Colar atalho.",
+        "D": "Recortar e Copiar."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/windows-microsoft-trechos.md",
+        "local": "Explorador de Arquivos no Windows",
+        "trecho": "Para mover a localização de um ficheiro ou pasta, selecione-o e, em seguida, selecione Cortar no friso. Navegue para a nova localização e, em seguida, selecione Colar."
+      },
+      "pegadinha": "confunde copiar com mover",
+      "n": 1,
+      "codigo": "g-0021"
+    },
+    {
+      "enunciado": "Uma servidora copiou dois trechos de texto, um de cada vez. Com o histórico da área de transferência já ativado, ela quer abrir a lista de itens copiados para recuperar o primeiro trecho. Qual atalho abre essa lista?",
+      "alternativas": {
+        "A": "Ctrl + V.",
+        "B": "Windows + E.",
+        "C": "Windows + V.",
+        "D": "Ctrl + Z."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/windows-microsoft-trechos.md",
+        "local": "Atalhos de teclado no Windows",
+        "trecho": "Tecla Windows +V | Abra o histórico da área de transferência."
+      },
+      "pegadinha": "confunde colar o último item com consultar o histórico",
+      "n": 2,
+      "codigo": "g-0022"
+    },
+    {
+      "enunciado": "Um servidor selecionou um arquivo no Explorador de Arquivos e quer editar seu nome usando uma tecla de função. Qual tecla inicia a renomeação?",
+      "alternativas": {
+        "A": "F2.",
+        "B": "F3.",
+        "C": "F4.",
+        "D": "F5."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/windows-microsoft-trechos.md",
+        "local": "Atalhos de teclado do Explorador de Arquivos",
+        "trecho": "F2 | Renomeie o item selecionado."
+      },
+      "pegadinha": "troca teclas de função com ações diferentes no Explorador",
+      "n": 3,
+      "codigo": "g-0023"
+    },
+    {
+      "enunciado": "Um usuário selecionou um arquivo armazenado no disco local e pressionou Shift + Delete no Explorador de Arquivos. Se ele confirmar a exclusão quando solicitado, o que acontece com o arquivo?",
+      "alternativas": {
+        "A": "É movido para a Lixeira.",
+        "B": "É removido da pasta e mantido na área de transferência.",
+        "C": "É ocultado na pasta atual.",
+        "D": "É excluído sem passar pela Lixeira."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/windows-microsoft-trechos.md",
+        "local": "Atalhos de teclado no Windows",
+        "trecho": "Shift+Delete | Apagar o item selecionado sem movê-lo para a Lixeira primeiro."
+      },
+      "pegadinha": "atribui a Shift + Delete o comportamento usual de Delete",
+      "n": 4,
+      "codigo": "g-0024"
+    },
+    {
+      "enunciado": "Uma fiscal está com uma planilha e um relatório abertos em janelas diferentes. Ela deseja alternar entre essas janelas usando o teclado. Qual atalho realiza essa ação?",
+      "alternativas": {
+        "A": "Alt + F4.",
+        "B": "Alt + Tab.",
+        "C": "Ctrl + Esc.",
+        "D": "Windows + D."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/windows-microsoft-trechos.md",
+        "local": "Atalhos de teclado para área de trabalho e outros atalhos gerais do Windows",
+        "trecho": "Alt+Tab | Alterne entre janelas abertas."
+      },
+      "pegadinha": "confunde alternar janelas com fechar a janela ou mostrar a área de trabalho",
+      "n": 5,
+      "codigo": "g-0025"
+    }
+  ],
+  "preparada_em": "2026-12-06T14:39:19"
+}

@@ -1,0 +1,102 @@
+{
+  "item": "PORT-1",
+  "formato": "multipla_escolha",
+  "questoes": [
+    {
+      "enunciado": "Depois de um feminicídio, o Ministério das Mulheres informou que acionou a rede de proteção para acolher os familiares. A nota cobrou uma resposta rápida do Estado e anunciou a mobilização de governos locais e movimentos sociais em uma campanha de prevenção à violência.\n\nQual conclusão pode ser tirada da nota?",
+      "alternativas": {
+        "A": "A campanha transfere aos movimentos sociais a responsabilidade pelo acolhimento dos familiares.",
+        "B": "A participação da sociedade depende do encerramento das providências do Estado.",
+        "C": "A atuação dos governos locais se limita a acompanhar casos já ocorridos.",
+        "D": "A nota combina medidas de resposta ao caso com ações para prevenir novos episódios."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "questao": "3849033"
+      },
+      "inspirada_em": [
+        "3849033"
+      ],
+      "pegadinha": "Confundir as providências tomadas após o caso com as medidas de prevenção.",
+      "n": 1,
+      "codigo": "g-0026"
+    },
+    {
+      "enunciado": "Revisões anteriores sobre atividade física e saúde mental haviam se concentrado em adultos ou incluído participantes com condições que poderiam influenciar os resultados. A nova revisão analisou diferentes faixas etárias e investigou o efeito de modalidades e intensidades variadas de exercício.\n\nAs atividades em grupo e com orientação profissional apresentaram resultados mais consistentes na redução dos sintomas depressivos. Na avaliação dos pesquisadores, a convivência pode reforçar o sentimento de pertencimento e a motivação para continuar. Um professor universitário da área de Educação Física ouvido pela reportagem destacou a importância da interação durante a prática coletiva.\n\nQue decisão da nova revisão responde diretamente à limitação de público mencionada no primeiro parágrafo?",
+      "alternativas": {
+        "A": "Examinar somente participantes com condições de saúde semelhantes.",
+        "B": "Incluir participantes de diferentes faixas etárias.",
+        "C": "Dar prioridade aos exercícios com orientação profissional.",
+        "D": "Comparar atividades coletivas com práticas individuais."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "questao": "3862051"
+      },
+      "inspirada_em": [
+        "3862051"
+      ],
+      "pegadinha": "Tomar outro aspecto da pesquisa como resposta à restrição de faixa etária.",
+      "n": 2,
+      "codigo": "g-0027"
+    },
+    {
+      "enunciado": "Revisões anteriores sobre atividade física e saúde mental haviam se concentrado em adultos ou incluído participantes com condições que poderiam influenciar os resultados. A nova revisão analisou diferentes faixas etárias e investigou o efeito de modalidades e intensidades variadas de exercício.\n\nAs atividades em grupo e com orientação profissional apresentaram resultados mais consistentes na redução dos sintomas depressivos. Na avaliação dos pesquisadores, a convivência pode reforçar o sentimento de pertencimento e a motivação para continuar. Um professor universitário da área de Educação Física ouvido pela reportagem destacou a importância da interação durante a prática coletiva.\n\nSegundo a explicação apresentada no texto, de que modo a convivência pode favorecer a continuidade da prática?",
+      "alternativas": {
+        "A": "Ao compensar a falta de orientação profissional.",
+        "B": "Ao tornar semelhantes os níveis de condicionamento dos participantes.",
+        "C": "Ao ampliar o sentimento de pertencimento e a motivação.",
+        "D": "Ao estimular a competição pelos melhores resultados."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "questao": "3862052"
+      },
+      "inspirada_em": [
+        "3862052"
+      ],
+      "pegadinha": "Introduzir a competição como mecanismo quando o texto aponta vínculo e motivação.",
+      "n": 3,
+      "codigo": "g-0028"
+    },
+    {
+      "enunciado": "Revisões anteriores sobre atividade física e saúde mental haviam se concentrado em adultos ou incluído participantes com condições que poderiam influenciar os resultados. A nova revisão analisou diferentes faixas etárias e investigou o efeito de modalidades e intensidades variadas de exercício.\n\nAs atividades em grupo e com orientação profissional apresentaram resultados mais consistentes na redução dos sintomas depressivos. Na avaliação dos pesquisadores, a convivência pode reforçar o sentimento de pertencimento e a motivação para continuar. Um professor universitário da área de Educação Física ouvido pela reportagem destacou a importância da interação durante a prática coletiva.\n\nQue função cumpre a identificação do especialista no último período?",
+      "alternativas": {
+        "A": "Reforçar a credibilidade da observação ao situar a fala de alguém da área.",
+        "B": "Apresentar uma segunda pesquisa com resultados independentes.",
+        "C": "Identificar a instituição responsável por selecionar os participantes.",
+        "D": "Indicar que a conclusão vale apenas para atividades universitárias."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "questao": "3862053"
+      },
+      "inspirada_em": [
+        "3862053"
+      ],
+      "pegadinha": "Confundir a credencial de quem comenta com a autoria ou o alcance do estudo.",
+      "n": 4,
+      "codigo": "g-0029"
+    },
+    {
+      "enunciado": "A retirada dos orelhões será gradual. A maior parte será desativada primeiro, enquanto alguns aparelhos permanecerão em funcionamento até o fim da transição em localidades sem cobertura de celular. Com o fim das concessões, os recursos antes destinados à telefonia pública serão redirecionados para redes móveis e banda larga.\n\nQual título sintetiza a informação principal do trecho?",
+      "alternativas": {
+        "A": "Fim das concessões altera as obrigações das operadoras",
+        "B": "Conexão móvel ainda falta em parte das localidades",
+        "C": "Investimentos em banda larga recebem novos recursos",
+        "D": "Orelhões serão retirados em etapas"
+      },
+      "gabarito": "D",
+      "apoio": {
+        "questao": "4080023"
+      },
+      "inspirada_em": [
+        "4080023"
+      ],
+      "pegadinha": "Eleger um detalhe da transição como tema central.",
+      "n": 5,
+      "codigo": "g-0030"
+    }
+  ],
+  "preparada_em": "2026-12-06T15:11:29"
+}

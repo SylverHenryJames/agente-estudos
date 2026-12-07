@@ -1,0 +1,92 @@
+{
+  "item": "MUN-1",
+  "formato": "multipla_escolha",
+  "questoes": [
+    {
+      "enunciado": "Na formação histórica de Contagem, qual era a função do Registro das Abóboras no período colonial?",
+      "alternativas": {
+        "A": "Distribuir terras para a formação de povoados.",
+        "B": "Organizar a venda da produção agrícola em feiras locais.",
+        "C": "Fiscalizar e cobrar tributos sobre mercadorias em circulação.",
+        "D": "Registrar os nascimentos e casamentos dos moradores."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/contagem-conhecimentos-gerais-trechos.md",
+        "local": "Prefeitura de Contagem — Contagem celebra 115 anos",
+        "trecho": "posto criado para fiscalizar e tributar mercadorias"
+      },
+      "n": 1,
+      "codigo": "g-0011"
+    },
+    {
+      "enunciado": "Qual iniciativa teve papel decisivo na transformação do perfil econômico de Contagem com o avanço da industrialização?",
+      "alternativas": {
+        "A": "A implantação da Cidade Industrial Juventino Dias.",
+        "B": "A abertura do Parque Ecológico do Eldorado.",
+        "C": "A criação do Festival Gastronômico das Abóboras.",
+        "D": "A restauração da antiga Casa do Registro."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/contagem-conhecimentos-gerais-trechos.md",
+        "local": "Prefeitura de Contagem — Contagem celebra 115 anos",
+        "trecho": "a implantação da Cidade Industrial Juventino Dias transformou definitivamente seu perfil econômico"
+      },
+      "n": 2,
+      "codigo": "g-0012"
+    },
+    {
+      "enunciado": "O Festival Gastronômico das Abóboras nasceu de uma iniciativa de convivência voltada a qual público?",
+      "alternativas": {
+        "A": "Estudantes da rede municipal.",
+        "B": "Trabalhadores do polo industrial.",
+        "C": "Produtores rurais da região metropolitana.",
+        "D": "Pessoas idosas ligadas a ações da assistência social."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/contagem-conhecimentos-gerais-trechos.md",
+        "local": "Prefeitura de Contagem — Festival das Abóboras",
+        "trecho": "Criado a partir das ações comunitárias da Política Municipal de Assistência Social com os grupos de pessoas idosas de Contagem"
+      },
+      "n": 3,
+      "codigo": "g-0013"
+    },
+    {
+      "enunciado": "Para justificar a proteção do entorno da represa de Várzea das Flores, qual função do reservatório deve ser considerada no planejamento metropolitano?",
+      "alternativas": {
+        "A": "A regularização da navegação comercial.",
+        "B": "O abastecimento de água da população.",
+        "C": "A geração de energia elétrica em escala regional.",
+        "D": "A irrigação de lavouras como atividade predominante."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/contagem-conhecimentos-gerais-trechos.md",
+        "local": "Prefeitura de Contagem — Operação Vargem das Flores",
+        "trecho": "A lagoa Várzea das Flores é um importante reservatório da Região Metropolitana de Belo Horizonte (RMBH), sendo responsável pelo abastecimento"
+      },
+      "n": 4,
+      "codigo": "g-0014"
+    },
+    {
+      "enunciado": "Segundo o IBGE, considerando a população apurada no Censo 2022 com a malha territorial de 2023, em qual faixa estava a população de Contagem?",
+      "alternativas": {
+        "A": "De 400 mil a menos de 500 mil habitantes.",
+        "B": "De 500 mil a menos de 600 mil habitantes.",
+        "C": "De 600 mil a menos de 700 mil habitantes.",
+        "D": "De 700 mil a menos de 800 mil habitantes."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/contagem-conhecimentos-gerais-trechos.md",
+        "local": "IBGE — População apurada no Censo 2022, malha territorial 2023",
+        "trecho": "621.863"
+      },
+      "n": 5,
+      "codigo": "g-0015"
+    }
+  ],
+  "preparada_em": "2026-12-06T14:34:41"
+}

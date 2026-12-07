@@ -1,0 +1,907 @@
+{
+  "item": "Simulado 01",
+  "formato": "multipla_escolha",
+  "cargo": "302 - Fiscal de Atividades Urbanas",
+  "questoes": [
+    {
+      "n": 1,
+      "codigo": "simulado-01-01",
+      "item": "PORT-1",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Qual interpretação melhor explica a mudança de avaliação da equipe ao fim do mês?",
+      "alternativas": {
+        "A": "A ausência de fila no balcão comprovou que todos já usavam o formulário sozinhos.",
+        "B": "O movimento do posto passou a indicar onde a orientação presencial continuava necessária.",
+        "C": "O movimento do posto demonstrou que o agendamento deveria ser abandonado.",
+        "D": "A adesão ao formulário tornou dispensável a orientação na entrada."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "Mostrava onde o atendimento ainda precisava de gente."
+      }
+    },
+    {
+      "n": 2,
+      "codigo": "simulado-01-02",
+      "item": "PORT-6",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Em “Ali, os servidores ajudavam a preencher o formulário”, a palavra “Ali” retoma qual local?",
+      "alternativas": {
+        "A": "O local onde se atendia ao telefone.",
+        "B": "O setor que desenvolveu o formulário eletrônico.",
+        "C": "O balcão do atendimento por agendamento.",
+        "D": "O posto de orientação junto à entrada."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "abriu um posto de orientação junto à entrada. Ali, os servidores"
+      }
+    },
+    {
+      "n": 3,
+      "codigo": "simulado-01-03",
+      "item": "PORT-7",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Em “Esse movimento, porém, já não era visto como sinal de fracasso”, qual relação “porém” estabelece?",
+      "alternativas": {
+        "A": "Contrapõe a permanência do movimento à avaliação que se fazia dele.",
+        "B": "Soma dois indícios de que a orientação deixou de ser necessária.",
+        "C": "Apresenta o movimento como causa da abertura do posto.",
+        "D": "Indica que a mudança de avaliação ocorreu antes da abertura do posto."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "Ao fim do mês, o posto continuava movimentado. Esse movimento, porém, já não era visto como sinal de fracasso."
+      }
+    },
+    {
+      "n": 4,
+      "codigo": "simulado-01-04",
+      "item": "PORT-5",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Em “a fila reapareceu no telefone”, o que a expressão “fila” representa no contexto?",
+      "alternativas": {
+        "A": "A formação de uma fila física diante do posto.",
+        "B": "A ordem de arquivamento dos formulários recebidos.",
+        "C": "A espera por atendimento em outro canal.",
+        "D": "A transferência das ligações para a entrada do prédio."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "o balcão ficou mais vazio, mas a fila reapareceu no telefone"
+      }
+    },
+    {
+      "n": 5,
+      "codigo": "simulado-01-05",
+      "item": "PORT-1",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Que medida foi adotada para enfrentar a dificuldade revelada pela procura por atendimento?",
+      "alternativas": {
+        "A": "Transferir toda a orientação para o telefone.",
+        "B": "Manter o agendamento e acrescentar orientação para o uso do formulário.",
+        "C": "Limitar o posto aos moradores que já tinham preenchido o formulário.",
+        "D": "Trocar o formulário eletrônico por um formulário em papel."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "Em vez de abandonar o agendamento, abriu um posto de orientação junto à entrada."
+      }
+    },
+    {
+      "n": 6,
+      "codigo": "simulado-01-06",
+      "item": "PORT-14",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "No trecho “percebeu que parte dos moradores dependia de ajuda”, que função o segmento iniciado por “que” exerce em relação a “percebeu”?",
+      "alternativas": {
+        "A": "Completa o sentido do verbo indicando o que foi percebido.",
+        "B": "Identifica quem realizou a ação de perceber.",
+        "C": "Indica em que momento ocorreu a percepção.",
+        "D": "Aponta a condição necessária para que a equipe percebesse algo."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "A equipe percebeu que parte dos moradores dependia de ajuda"
+      }
+    },
+    {
+      "n": 7,
+      "codigo": "simulado-01-07",
+      "item": "PORT-2",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Qual é a organização predominante do texto?",
+      "alternativas": {
+        "A": "Sequência de instruções a serem cumpridas pelo leitor.",
+        "B": "Descrição estática das instalações do atendimento.",
+        "C": "Relato de acontecimentos encadeados no tempo.",
+        "D": "Lista de requisitos para autorizar um agendamento."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "Na primeira semana do atendimento por agendamento (...) Ao fim do mês"
+      }
+    },
+    {
+      "n": 8,
+      "codigo": "simulado-01-08",
+      "item": "PORT-9",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Os verbos “ajudavam” e “explicavam”, no contexto, indicam ações com qual valor temporal?",
+      "alternativas": {
+        "A": "Ações concluídas em momento anterior à percepção da equipe.",
+        "B": "Ordens dirigidas aos servidores naquele instante.",
+        "C": "Ações futuras dependentes de uma condição.",
+        "D": "Ações habituais no passado."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "Ali, os servidores ajudavam a preencher o formulário e explicavam como acompanhar o pedido."
+      }
+    },
+    {
+      "n": 9,
+      "codigo": "simulado-01-09",
+      "item": "PORT-17",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "Em “Esse movimento, porém, já não era visto como sinal de fracasso”, o que as duas vírgulas isolam?",
+      "alternativas": {
+        "A": "Uma enumeração de sinais de fracasso.",
+        "B": "O conectivo intercalado entre o sujeito e o restante da oração.",
+        "C": "O sujeito da oração.",
+        "D": "Uma expressão que funciona como vocativo."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "Esse movimento, porém, já não era visto como sinal de fracasso."
+      }
+    },
+    {
+      "n": 10,
+      "codigo": "simulado-01-10",
+      "item": "PORT-9",
+      "disciplina": "PORT",
+      "peso": 2,
+      "enunciado": "No trecho “Esse movimento, porém, já não era visto como sinal de fracasso”, em que voz está a forma verbal “era visto”?",
+      "alternativas": {
+        "A": "Voz ativa.",
+        "B": "Voz passiva sintética.",
+        "C": "Voz passiva analítica.",
+        "D": "Voz reflexiva."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Texto-base de Língua Portuguesa",
+        "trecho": "Esse movimento, porém, já não era visto como sinal de fracasso."
+      }
+    },
+    {
+      "n": 11,
+      "codigo": "simulado-01-11",
+      "item": "RL-4",
+      "disciplina": "RL",
+      "peso": 2,
+      "enunciado": "O número de pedidos concluídos aumentou 20% em janeiro e diminuiu 20% em fevereiro, sempre em relação ao mês anterior. Em relação a dezembro, o número de fevereiro ficou",
+      "alternativas": {
+        "A": "4% menor.",
+        "B": "4% maior.",
+        "C": "8% menor.",
+        "D": "igual."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Demonstrações de Raciocínio Lógico",
+        "trecho": "(1,20 × 0,80 − 1) × 100 = -4%."
+      }
+    },
+    {
+      "n": 12,
+      "codigo": "simulado-01-12",
+      "item": "RL-3",
+      "disciplina": "RL",
+      "peso": 2,
+      "enunciado": "Seis equipes com a mesma produtividade vistoriaram 48 imóveis em quatro dias úteis. Mantido o ritmo por equipe, quantos imóveis nove equipes vistoriarão em cinco dias úteis?",
+      "alternativas": {
+        "A": "96.",
+        "B": "72.",
+        "C": "80.",
+        "D": "90."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Demonstrações de Raciocínio Lógico",
+        "trecho": "48 ÷ (6 × 4) × 9 × 5 = 90."
+      }
+    },
+    {
+      "n": 13,
+      "codigo": "simulado-01-13",
+      "item": "RL-8",
+      "disciplina": "RL",
+      "peso": 2,
+      "enunciado": "Qual alternativa é a negação de “Todo requerimento recebido tem pelo menos um anexo”?",
+      "alternativas": {
+        "A": "Nenhum requerimento recebido tem anexo.",
+        "B": "Pelo menos um requerimento recebido não tem nenhum anexo.",
+        "C": "Pelo menos um requerimento recebido tem anexo.",
+        "D": "Todo requerimento recebido tem exatamente um anexo."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Demonstrações de Raciocínio Lógico",
+        "trecho": "A negação de ∀x P(x) é ∃x ¬P(x). Portanto, existe um requerimento recebido sem nenhum anexo."
+      }
+    },
+    {
+      "n": 14,
+      "codigo": "simulado-01-14",
+      "item": "RL-11",
+      "disciplina": "RL",
+      "peso": 2,
+      "enunciado": "Em um lote de 60 processos, 34 têm planta e 27 têm memorial descritivo. Desses, 12 têm os dois documentos. Quantos processos não têm nenhum dos dois?",
+      "alternativas": {
+        "A": "11.",
+        "B": "15.",
+        "C": "23.",
+        "D": "1."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Demonstrações de Raciocínio Lógico",
+        "trecho": "60 − (34 + 27 − 12) = 11."
+      }
+    },
+    {
+      "n": 15,
+      "codigo": "simulado-01-15",
+      "item": "RL-15",
+      "disciplina": "RL",
+      "peso": 2,
+      "enunciado": "Uma caixa contém cinco cartões de vistorias concluídas e três de vistorias pendentes. Dois cartões serão sorteados ao acaso, sem reposição. Qual é a probabilidade de ambos serem de vistorias pendentes?",
+      "alternativas": {
+        "A": "1/4.",
+        "B": "9/64.",
+        "C": "3/14.",
+        "D": "3/28."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Demonstrações de Raciocínio Lógico",
+        "trecho": "(3/8) × (2/7) = 6/56 = 3/28."
+      }
+    },
+    {
+      "n": 16,
+      "codigo": "simulado-01-16",
+      "item": "INFO-1",
+      "disciplina": "INFO",
+      "peso": 1,
+      "enunciado": "No Windows 11, uma servidora quer alternar por teclado para outro aplicativo já aberto. Qual atalho atende a essa finalidade?",
+      "alternativas": {
+        "A": "Windows + E.",
+        "B": "Ctrl + Tab.",
+        "C": "Alt + Tab.",
+        "D": "Windows + L."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Microsoft Support — Como realizar multitarefas no Windows",
+        "trecho": "O atalho de teclado Alt + Tab permite alternar rapidamente entre aplicativos abertos na área de trabalho atual."
+      }
+    },
+    {
+      "n": 17,
+      "codigo": "simulado-01-17",
+      "item": "INFO-2",
+      "disciplina": "INFO",
+      "peso": 1,
+      "enunciado": "Em uma planilha do Excel, uma fiscal quer somar todos os valores do intervalo de B2 a B7, incluindo as células intermediárias. Qual fórmula deve usar?",
+      "alternativas": {
+        "A": "=MÉDIA(B2:B7)",
+        "B": "=MÁXIMO(B2:B7)",
+        "C": "=SOMA(B2;B7)",
+        "D": "=SOMA(B2:B7)"
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Microsoft Support — Função SOMA",
+        "trecho": "É possível adicionar valores individuais, referências de célula ou intervalos, ou uma mistura dos três."
+      }
+    },
+    {
+      "n": 18,
+      "codigo": "simulado-01-18",
+      "item": "INFO-2",
+      "disciplina": "INFO",
+      "peso": 1,
+      "enunciado": "Uma pessoa precisa consultar uma planilha do Google sem poder editar células nem adicionar comentários. Qual perfil atende ao pedido?",
+      "alternativas": {
+        "A": "Proprietário.",
+        "B": "Leitor.",
+        "C": "Comentarista.",
+        "D": "Editor."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Ajuda do Google — Saiba mais sobre o acesso aos arquivos",
+        "trecho": "Leitor: você pode encontrar o arquivo, mas não pode mudar nem adicionar comentários."
+      }
+    },
+    {
+      "n": 19,
+      "codigo": "simulado-01-19",
+      "item": "INFO-6",
+      "disciplina": "INFO",
+      "peso": 1,
+      "enunciado": "Uma mensagem supostamente enviada pelo setor de TI exige que uma servidora redefina sua senha em um link recebido. Ela suspeita da mensagem. Como deve verificar a solicitação?",
+      "alternativas": {
+        "A": "Confirmar com o setor de TI por um canal oficial já conhecido, sem usar o link recebido.",
+        "B": "Responder ao remetente para que ele confirme a origem da mensagem.",
+        "C": "Abrir o link em janela anônima para verificar se o endereço parece legítimo.",
+        "D": "Confiar na solicitação se a mensagem contiver a assinatura visual do setor."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "CISA — Avoid Phishing Scams",
+        "trecho": "Look up another way to contact"
+      }
+    },
+    {
+      "n": 20,
+      "codigo": "simulado-01-20",
+      "item": "INFO-7",
+      "disciplina": "INFO",
+      "peso": 1,
+      "enunciado": "Uma equipe usa o Histórico de Arquivos do Windows para proteger pastas incluídas em uma biblioteca. Em qual situação o recurso é diretamente útil?",
+      "alternativas": {
+        "A": "Impedir que um usuário renomeie um arquivo.",
+        "B": "Impedir que outro aplicativo acesse uma pasta.",
+        "C": "Recuperar uma versão anterior de um arquivo protegido.",
+        "D": "Identificar quem visualizou um documento compartilhado."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Microsoft Support — Fazer backup e restaurar com o Histórico de Arquivos",
+        "trecho": "Para restaurar uma versão anterior de um arquivo ou uma pasta incluída em uma biblioteca"
+      }
+    },
+    {
+      "n": 21,
+      "codigo": "simulado-01-21",
+      "item": "MUN-6",
+      "disciplina": "MUN",
+      "peso": 1,
+      "enunciado": "Em uma visita ao Parque Gentil Diniz, a professora quer mostrar uma técnica usada no casarão colonial ali preservado. Qual técnica deve destacar?",
+      "alternativas": {
+        "A": "Alvenaria com blocos de concreto aparente.",
+        "B": "Estrutura de aço e vidro.",
+        "C": "Concreto pré-moldado.",
+        "D": "Pau a pique."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Prefeitura de Contagem — Parque Gentil Diniz",
+        "trecho": "com estrutura de pau a pique"
+      }
+    },
+    {
+      "n": 22,
+      "codigo": "simulado-01-22",
+      "item": "MUN-5",
+      "disciplina": "MUN",
+      "peso": 1,
+      "enunciado": "Uma exposição sobre Contagem divide a história econômica da cidade em períodos. Qual fato é adequado para marcar a transformação associada à industrialização?",
+      "alternativas": {
+        "A": "A criação do Registro das Abóboras.",
+        "B": "A implantação da Cidade Industrial Juventino Dias.",
+        "C": "A abertura da Casa de Cacos à visitação.",
+        "D": "O tombamento do casarão do Parque Gentil Diniz."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/contagem-conhecimentos-gerais-trechos.md",
+        "local": "Prefeitura de Contagem — Contagem celebra 115 anos",
+        "trecho": "a implantação da Cidade Industrial Juventino Dias transformou definitivamente seu perfil econômico"
+      }
+    },
+    {
+      "n": 23,
+      "codigo": "simulado-01-23",
+      "item": "MUN-6",
+      "disciplina": "MUN",
+      "peso": 1,
+      "enunciado": "Uma escola prepara uma visita sobre o uso de mosaicos de louça e cerâmica na arquitetura local. Qual bem cultural de Contagem é diretamente associado a essa técnica?",
+      "alternativas": {
+        "A": "Casa de Cacos.",
+        "B": "Casa do Registro.",
+        "C": "Estação Bernardo Monteiro.",
+        "D": "Casarão do Parque Gentil Diniz."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Prefeitura de Contagem — Casa de Cacos",
+        "trecho": "Construído e revestido com mosaicos de louças e cerâmica"
+      }
+    },
+    {
+      "n": 24,
+      "codigo": "simulado-01-24",
+      "item": "MUN-4",
+      "disciplina": "MUN",
+      "peso": 1,
+      "enunciado": "Um projeto para preservar a qualidade da água na bacia de Várzea das Flores destaca a importância regional do reservatório. Qual serviço fundamenta essa justificativa?",
+      "alternativas": {
+        "A": "Armazenamento de água para irrigação como finalidade predominante.",
+        "B": "Geração de eletricidade para o polo industrial de Contagem.",
+        "C": "Abastecimento de água na Região Metropolitana de Belo Horizonte.",
+        "D": "Transporte aquaviário entre os municípios da região."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/contagem-conhecimentos-gerais-trechos.md",
+        "local": "Prefeitura de Contagem — Operação Vargem das Flores",
+        "trecho": "A lagoa Várzea das Flores é um importante reservatório da Região Metropolitana de Belo Horizonte (RMBH), sendo responsável pelo abastecimento"
+      }
+    },
+    {
+      "n": 25,
+      "codigo": "simulado-01-25",
+      "item": "MUN-3",
+      "disciplina": "MUN",
+      "peso": 1,
+      "enunciado": "Que símbolo oficial a Prefeitura de Contagem identificou como elemento principal da identidade visual divulgada na campanha “Trabalho todo dia”?",
+      "alternativas": {
+        "A": "A bandeira de Minas Gerais.",
+        "B": "O brasão do município.",
+        "C": "O mapa das regionais.",
+        "D": "O selo da Cidade Industrial."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Prefeitura de Contagem — Trabalho todo dia",
+        "trecho": "traz como principal elemento o brasão oficial do município"
+      }
+    },
+    {
+      "n": 26,
+      "codigo": "simulado-01-26",
+      "item": "FISCAL-2",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "O Município está revisando seu plano diretor. A equipe propõe limitar a sua abrangência à sede urbana e deixar os distritos e a área rural fora do plano. À luz do Estatuto da Cidade, qual ajuste é necessário?",
+      "alternativas": {
+        "A": "Incluir apenas os distritos com sede urbana consolidada.",
+        "B": "Incluir somente as áreas rurais com atividade econômica licenciada.",
+        "C": "Acrescentar somente as áreas rurais previstas para futura urbanização.",
+        "D": "Estender o plano diretor a todo o território municipal."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/estatuto-da-cidade-trechos.md",
+        "local": "art. 40, § 2º",
+        "trecho": "O plano diretor deverá englobar o território do Município como um todo."
+      }
+    },
+    {
+      "n": 27,
+      "codigo": "simulado-01-27",
+      "item": "FISCAL-1",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Em uma região metropolitana, o gestor de um município com menos de 20 mil habitantes afirma que o tamanho da população, por si só, afasta a exigência de plano diretor. Segundo o Estatuto da Cidade, como avaliar a afirmação?",
+      "alternativas": {
+        "A": "A integração à região metropolitana é hipótese autônoma de obrigatoriedade.",
+        "B": "A integração à região metropolitana só importa quando a população municipal supera 20 mil habitantes.",
+        "C": "A exigência depende de a própria região metropolitana ter aprovado um plano diretor.",
+        "D": "A obrigatoriedade só existe se o município for a sede da região metropolitana."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/estatuto-da-cidade-trechos.md",
+        "local": "art. 41, II",
+        "trecho": "II - integrantes de regiões metropolitanas e aglomerações urbanas;"
+      }
+    },
+    {
+      "n": 28,
+      "codigo": "simulado-01-28",
+      "item": "FISCAL-6",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Moradores pedem para consultar os documentos que integram o Estudo de Impacto de Vizinhança de um empreendimento vizinho. Qual orientação é compatível com o Estatuto da Cidade?",
+      "alternativas": {
+        "A": "A consulta se restringe aos proprietários de imóveis confrontantes.",
+        "B": "A consulta pública depende de autorização do empreendedor que custeou o estudo.",
+        "C": "Os documentos ficam disponíveis no órgão municipal competente para qualquer interessado.",
+        "D": "A consulta se restringe aos órgãos públicos que participaram do licenciamento."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/estatuto-da-cidade-trechos.md",
+        "local": "art. 37, parágrafo único",
+        "trecho": "Dar-se-á publicidade aos documentos integrantes do EIV, que ficarão disponíveis para consulta, no órgão competente do Poder Público municipal, por qualquer interessado."
+      }
+    },
+    {
+      "n": 29,
+      "codigo": "simulado-01-29",
+      "item": "FISCAL-5",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Uma gleba urbana será dividida em lotes destinados à edificação. O projeto aproveita as vias existentes sem abrir, prolongar, modificar ou ampliar vias ou logradouros. Como a legislação federal classifica a operação?",
+      "alternativas": {
+        "A": "Remembramento.",
+        "B": "Desmembramento.",
+        "C": "Regularização de edificação.",
+        "D": "Loteamento."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Lei federal nº 6.766, arts. 2º e 22",
+        "trecho": "Considera-se desmembramento a subdivisão de gleba em lotes destinados a edificação, com aproveitamento do sistema viário existente"
+      }
+    },
+    {
+      "n": 30,
+      "codigo": "simulado-01-30",
+      "item": "FISCAL-11",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "As vias e praças de um loteamento constam do projeto e do memorial descritivo. Pela regra geral da lei federal de parcelamento do solo urbano, quando passam ao domínio municipal?",
+      "alternativas": {
+        "A": "Na data de conclusão das obras de pavimentação.",
+        "B": "Na data da aprovação do projeto pela Prefeitura.",
+        "C": "Na data da primeira alienação de um lote.",
+        "D": "Na data do registro do loteamento."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Lei federal nº 6.766, arts. 2º e 22",
+        "trecho": "Desde a data de registro do loteamento, passam a integrar o domínio do Município as vias e praças"
+      }
+    },
+    {
+      "n": 31,
+      "codigo": "simulado-01-31",
+      "item": "FISCAL-3",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Dois imóveis têm a mesma área e frentes de igual largura, mas ficam em zonas distintas de Contagem. Ao orientar os donos sobre a subdivisão, o servidor deve considerar que",
+      "alternativas": {
+        "A": "a frente e a área mínimas aplicáveis podem variar conforme o zoneamento.",
+        "B": "os parâmetros são idênticos porque os imóveis estão no mesmo município.",
+        "C": "a frente mínima depende exclusivamente da largura atual de cada lote.",
+        "D": "a área mínima depende exclusivamente do uso que o requerente pretende dar ao imóvel."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Prefeitura de Contagem — Perguntas frequentes sobre subdivisão de imóveis",
+        "trecho": "Os parâmetros existentes para aprovação desses processos, como frente e área mínima, dependem do zoneamento em que o imóvel se localiza"
+      }
+    },
+    {
+      "n": 32,
+      "codigo": "simulado-01-32",
+      "item": "FISCAL-4",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Um comerciante recebeu resposta favorável à Consulta de Viabilidade para instalar uma atividade não residencial em Contagem. A atividade depende de licenciamento, e o comerciante ainda não obteve licença. Que efeito tem a resposta favorável?",
+      "alternativas": {
+        "A": "A consulta autoriza a atividade enquanto não houver alterações no imóvel.",
+        "B": "A consulta substitui a licença sempre que o endereço informado estiver correto.",
+        "C": "A consulta pode orientar o interessado, mas seu resultado não autoriza o exercício da atividade.",
+        "D": "A consulta vale como licença provisória até a fiscalização do estabelecimento."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Decreto municipal nº 1.830, arts. 8º e 9º",
+        "trecho": "O resultado da Consulta de Viabilidade não confere direito ao exercício da atividade e será fornecido independentemente da abertura de processo de LA no imóvel."
+      }
+    },
+    {
+      "n": 33,
+      "codigo": "simulado-01-33",
+      "item": "FISCAL-7",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Uma pessoa está preenchendo a Consulta de Viabilidade para uma atividade não residencial em Contagem. O imóvel não possui índice cadastral de IPTU. Para informar sua localização, qual dado atende à exigência prevista para essa hipótese?",
+      "alternativas": {
+        "A": "O número do futuro alvará da atividade.",
+        "B": "O endereço completo do imóvel.",
+        "C": "O endereço completo da residência do requerente.",
+        "D": "O bairro e a atividade pretendida, sem identificar o imóvel."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Decreto municipal nº 1.830, arts. 8º e 9º",
+        "trecho": "o índice cadastral do IPTU do imóvel onde se pretende exercer a atividade, se existente, ou endereço completo dele, para Consulta de Viabilidade"
+      }
+    },
+    {
+      "n": 34,
+      "codigo": "simulado-01-34",
+      "item": "FISCAL-4",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Em um licenciamento de edificação, foi emitida apenas a Certidão de Aprovação. Ainda há condicionantes para a emissão do Alvará de Construção. Qual deve ser a providência do interessado quanto a essas exigências?",
+      "alternativas": {
+        "A": "Comprovar seu cumprimento e requerer o Alvará de Construção.",
+        "B": "Iniciar a obra e comprovar seu cumprimento somente na vistoria de baixa.",
+        "C": "Solicitar a Certidão de Baixa antes de requerer o Alvará de Construção.",
+        "D": "Renovar a Certidão de Aprovação e usar a renovação como licença de execução."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Decreto municipal nº 1.837, arts. 52 e 54",
+        "trecho": "para comprovar o cumprimento das exigências e requerer o Alvará de Construção"
+      }
+    },
+    {
+      "n": 35,
+      "codigo": "simulado-01-35",
+      "item": "FISCAL-8",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Durante fiscalização de obra em Contagem, a equipe pede para ver o Alvará de Construção e os projetos aprovados. Segundo o decreto municipal sobre ocupação do solo, qual é a obrigação do responsável técnico quanto a esses documentos?",
+      "alternativas": {
+        "A": "Disponibilizar as cópias apenas quando pedir a baixa da construção.",
+        "B": "Manter as cópias apenas no escritório do autor do projeto.",
+        "C": "Manter cópias no canteiro, em local de fácil acesso à fiscalização.",
+        "D": "Manter as cópias apenas na sede da empresa executora."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Decreto municipal nº 1.837, arts. 52 e 54",
+        "trecho": "O responsável técnico deverá manter no canteiro de obras, cópia da anotação de responsabilidade técnica ou equivalente, referente à execução, cópia do Alvará de Construção e dos projetos aprovados, em local de fácil acesso à fiscalização."
+      }
+    },
+    {
+      "n": 36,
+      "codigo": "simulado-01-36",
+      "item": "FISCAL-5",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Uma empresa propõe instalar mobiliário urbano na calçada. O projeto desloca os pedestres para a pista de veículos no trecho ocupado. Qual avaliação segue o Código de Posturas de Contagem?",
+      "alternativas": {
+        "A": "A faixa de pedestres pode ser substituída por aviso de desvio na entrada do trecho.",
+        "B": "O desvio para a pista é permitido desde que o mobiliário possa ser retirado.",
+        "C": "O mobiliário tem prioridade se a calçada for usada também para convivência.",
+        "D": "A proposta deve preservar uma faixa livre contínua, acessível e sem obstáculos."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Código de Posturas de Contagem, arts. 18, 22 e 162",
+        "trecho": "desde que seja preservada faixa livre de circulação de pedestres (...) contínua, nivelada, estável, antiderrapante e livre de obstáculos"
+      }
+    },
+    {
+      "n": 37,
+      "codigo": "simulado-01-37",
+      "item": "FISCAL-5",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Um serviço programado de engenharia vai interferir no funcionamento de um logradouro público em Contagem. A situação é ordinária e o serviço não se enquadra em hipótese de dispensa. Qual providência o Código de Posturas exige?",
+      "alternativas": {
+        "A": "Executar o serviço e comunicar a Prefeitura somente ao final.",
+        "B": "Obter autorização prévia do órgão municipal competente.",
+        "C": "Pedir autorização apenas se o prazo de execução for prorrogado.",
+        "D": "Substituir a autorização pela concordância escrita dos moradores da via."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Código de Posturas de Contagem, arts. 18, 22 e 162",
+        "trecho": "fica condicionada previamente a autorização, a título precário"
+      }
+    },
+    {
+      "n": 38,
+      "codigo": "simulado-01-38",
+      "item": "FISCAL-9",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Na análise de um pedido de baixa de construção, o relatório fotográfico foi admitido, mas as imagens são insuficientes para verificar a conformidade da obra. Segundo o Código de Obras, qual providência deve ser tomada?",
+      "alternativas": {
+        "A": "Realizar vistoria fiscal presencial.",
+        "B": "Tomar o projeto aprovado como prova de que a execução foi regular.",
+        "C": "Indeferir a baixa automaticamente, sem verificação presencial.",
+        "D": "Conceder a baixa sob condição de futura vistoria."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Código de Obras de Contagem, art. 17, § 2º",
+        "trecho": "Caso haja dúvidas quanto à veracidade ou insuficiência das informações apresentadas por meio de videoconferência remota ou relatório fotográfico, será realizada a vistoria fiscal presencial."
+      }
+    },
+    {
+      "n": 39,
+      "codigo": "simulado-01-39",
+      "item": "FISCAL-10",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Um processo de fiscalização em Contagem começou com um documento que não constitui auto de infração nem de constatação. Qual encaminhamento segue o Código de Posturas?",
+      "alternativas": {
+        "A": "Aplicar a penalidade com base apenas no documento que abriu o processo.",
+        "B": "Converter o documento inicial em auto sem apuração adicional.",
+        "C": "Promover diligência, lavrar o auto cabível e juntá-lo ao processo.",
+        "D": "Abrir processo distinto e manter o auto fora dos autos iniciais."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Código de Posturas de Contagem, arts. 18, 22 e 162",
+        "trecho": "Nos casos em que o processo for iniciado por documento que não seja auto de infração ou constatação, a Fiscalização Municipal promoverá diligência, lavrará o auto cabível e providenciará sua juntada no processo administrativo."
+      }
+    },
+    {
+      "n": 40,
+      "codigo": "simulado-01-40",
+      "item": "FISCAL-1",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Uma edificação está em núcleo urbano em processo de REURB-S, fora de Zona de Especial Interesse Social. Considerando apenas a localização e a situação do núcleo, o que prevê a Lei de Regularização de Edificações de Contagem?",
+      "alternativas": {
+        "A": "O enquadramento depende sempre de o núcleo estar em ZEIS.",
+        "B": "O enquadramento só é possível depois de encerrado o processo de REURB-S.",
+        "C": "A regularização edilícia de interesse social alcança apenas núcleos que nunca passaram por REURB-S.",
+        "D": "Estar fora de ZEIS não impede o enquadramento nessa hipótese de regularização edilícia de interesse social."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Lei de Regularização de Edificações de Contagem, art. 8º, II",
+        "trecho": "situadas em núcleos urbanos já regularizados ou em processo de regularização por meio de REURB-S, ainda que não localizadas em ZEIS"
+      }
+    },
+    {
+      "n": 41,
+      "codigo": "simulado-01-41",
+      "item": "FISCAL-11",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "A equipe tem a planta de um loteamento e quer cruzar a posição dos lotes com os limites de bacias hidrográficas na plataforma de informações urbanísticas de Contagem. Qual procedimento é adequado?",
+      "alternativas": {
+        "A": "Consultar apenas o memorial descritivo do loteamento e ignorar a camada das bacias.",
+        "B": "Sobrepor as camadas geográficas de lote e quadra e de bacias hidrográficas.",
+        "C": "Sobrepor as camadas de macrozoneamento e bacias sem localizar os lotes.",
+        "D": "Comparar a população dos bairros sem localizar os lotes no mapa."
+      },
+      "gabarito": "B",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Prefeitura de Contagem — Informações urbanísticas",
+        "trecho": "Lote e quadra conforme plantas de parcelamentos; (...) Bacias hidrográficas;"
+      }
+    },
+    {
+      "n": 42,
+      "codigo": "simulado-01-42",
+      "item": "FISCAL-12",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Ao montar um quadro de instrumentos da Política Nacional do Meio Ambiente, a equipe quer registrar a avaliação que antecipa efeitos ambientais de uma atividade. Qual instrumento corresponde a essa descrição?",
+      "alternativas": {
+        "A": "Criação de espaços territoriais especialmente protegidos.",
+        "B": "Estabelecimento de padrões de qualidade ambiental.",
+        "C": "Zoneamento ambiental.",
+        "D": "Avaliação de impactos ambientais."
+      },
+      "gabarito": "D",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Política Nacional do Meio Ambiente, art. 9º, III",
+        "trecho": "a avaliação de impactos ambientais"
+      }
+    },
+    {
+      "n": 43,
+      "codigo": "simulado-01-43",
+      "item": "FISCAL-12",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Uma infração ambiental foi cometida por decisão do representante legal de uma empresa, em benefício dela. Segundo a Lei de Crimes Ambientais, responsabilizar a empresa impede a responsabilização das pessoas físicas envolvidas no mesmo fato?",
+      "alternativas": {
+        "A": "Não. A responsabilidade da empresa pode coexistir com a dos autores, coautores ou partícipes.",
+        "B": "Sim. A responsabilidade da empresa absorve a das pessoas físicas pela mesma conduta.",
+        "C": "Sim. As pessoas físicas só podem responder se a empresa não tiver obtido benefício.",
+        "D": "Não, mas apenas se a empresa for responsabilizada administrativamente."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Lei de Crimes Ambientais, art. 3º, parágrafo único",
+        "trecho": "A responsabilidade das pessoas jurídicas não exclui a das pessoas físicas, autoras, co-autoras ou partícipes do mesmo fato."
+      }
+    },
+    {
+      "n": 44,
+      "codigo": "simulado-01-44",
+      "item": "FISCAL-12",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Em um projeto sobre a Política Municipal do Meio Ambiente de Contagem, a equipe procura o órgão colegiado com atribuições deliberativas, consultivas, normativas e recursais. Qual órgão corresponde a essa descrição?",
+      "alternativas": {
+        "A": "Diretoria de Resolução de Conflitos Ambientais.",
+        "B": "Comissão de Planejamento Urbano.",
+        "C": "Conselho Municipal do Meio Ambiente de Contagem.",
+        "D": "Secretaria Municipal de Meio Ambiente, na função de órgão central."
+      },
+      "gabarito": "C",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Política Municipal do Meio Ambiente de Contagem, arts. 1º e 4º",
+        "trecho": "Conselho Municipal do Meio Ambiente de Contagem - COMAC, órgão colegiado de caráter deliberativo, consultivo, normativo e recursal;"
+      }
+    },
+    {
+      "n": 45,
+      "codigo": "simulado-01-45",
+      "item": "FISCAL-12",
+      "disciplina": "FISCAL",
+      "peso": 3,
+      "enunciado": "Em uma ação comunitária de recuperação de uma área degradada, um morador afirma que defender e preservar o meio ambiente é dever exclusivo da Prefeitura. Como a Política Municipal do Meio Ambiente de Contagem trata esse dever?",
+      "alternativas": {
+        "A": "Abrange o Poder Público e a comunidade.",
+        "B": "Passa integralmente à comunidade quando a ação é voluntária.",
+        "C": "Cabe apenas ao órgão ambiental municipal.",
+        "D": "Cabe apenas aos donos dos imóveis da área."
+      },
+      "gabarito": "A",
+      "apoio": {
+        "fonte": "estudo/fontes/simulado-01-referencias.md",
+        "local": "Política Municipal do Meio Ambiente de Contagem, arts. 1º e 4º",
+        "trecho": "sendo dever do Poder Público e da Comunidade defendê-lo e preservá-lo;"
+      }
+    }
+  ]
+}
